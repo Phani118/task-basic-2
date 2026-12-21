@@ -1,0 +1,19 @@
+{
+  "invoice_id": "AHC-1182",
+  "vendor_name": "Apex Hardware Components",
+  "invoice_date": "2026-12-20",
+  "total_amount": 184.0,
+  "currency": "USD",
+  "items": [
+    {
+      "description": "Raspberry Pi 5 8GB",
+      "quantity": 2,
+      "unit_price": 80.0
+    },
+    {
+      "description": "USB-C Power Supply",
+      "quantity": 2,
+      "unit_price": 12.0
+    }
+  ]
+}

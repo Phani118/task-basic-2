@@ -1,0 +1,19 @@
+{
+  "invoice_id": "ED-7719",
+  "vendor_name": "Eurodata Hosting Gmbh",
+  "invoice_date": "2026-12-18",
+  "total_amount": 51.0,
+  "currency": "EUR",
+  "items": [
+    {
+      "description": "EU Managed Postgres Node",
+      "quantity": 1,
+      "unit_price": 38.0
+    },
+    {
+      "description": "Automated Backup Storage",
+      "quantity": 2,
+      "unit_price": 6.5
+    }
+  ]
+}

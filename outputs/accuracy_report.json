@@ -1,0 +1,58 @@
+{
+  "provider": "mock",
+  "validator_backend": "stdlib_schema_fallback",
+  "is_mock": true,
+  "documents_processed": 10,
+  "retry_events": [
+    {
+      "document": "invoice_03.txt",
+      "attempts": 2,
+      "errors": [
+        "Attempt 1 failed: invoice_date must be YYYY-MM-DD, got '15/12/2026'."
+      ]
+    },
+    {
+      "document": "invoice_10.txt",
+      "attempts": 2,
+      "errors": [
+        "Attempt 1 failed: currency must be INR, USD, or EUR, got 'RS'."
+      ]
+    }
+  ],
+  "accuracy": {
+    "overall_accuracy_pct": 100.0,
+    "total_docs": 10,
+    "per_field": {
+      "invoice_id": {
+        "matched": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "vendor_name": {
+        "matched": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "invoice_date": {
+        "matched": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "total_amount": {
+        "matched": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "currency": {
+        "matched": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      },
+      "items_count": {
+        "matched": 10,
+        "total": 10,
+        "accuracy_pct": 100.0
+      }
+    }
+  }
+}

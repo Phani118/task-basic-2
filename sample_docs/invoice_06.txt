@@ -1,0 +1,7 @@
+EURODATA HOSTING GMBH
+Invoice: ED-7719
+Date: 2026-12-18
+Services:
+  - EU Managed Postgres Node (1 x EUR 38.00)
+  - Automated Backup Storage (2 x EUR 6.50)
+Total: EUR 51.00

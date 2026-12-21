@@ -1,0 +1,19 @@
+{
+  "invoice_id": "TB-8841",
+  "vendor_name": "TechBooks India",
+  "invoice_date": "2026-12-14",
+  "total_amount": 6700.0,
+  "currency": "INR",
+  "items": [
+    {
+      "description": "Designing Data-Intensive Apps",
+      "quantity": 3,
+      "unit_price": 1500.0
+    },
+    {
+      "description": "Hands-On LLM Engineering",
+      "quantity": 2,
+      "unit_price": 1100.0
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+INVOICE
+Company: Deccan Networking Solutions
+No: DNS-2026-512
+Invoice Date: 17-12-2026
+Description:
+  - Cat6 Ethernet Cable Box (2 x INR 2100.00)
+  - 8-Port Gigabit Switch (1 x INR 1850.00)
+Net Total: INR 6050.00

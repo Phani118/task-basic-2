@@ -1,0 +1,19 @@
+{
+  "invoice_id": "DNS-2026-512",
+  "vendor_name": "Deccan Networking Solutions",
+  "invoice_date": "2026-12-17",
+  "total_amount": 6050.0,
+  "currency": "INR",
+  "items": [
+    {
+      "description": "Cat6 Ethernet Cable Box",
+      "quantity": 2,
+      "unit_price": 2100.0
+    },
+    {
+      "description": "8-Port Gigabit Switch",
+      "quantity": 1,
+      "unit_price": 1850.0
+    }
+  ]
+}

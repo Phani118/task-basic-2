@@ -1,0 +1,8 @@
+BILL RECEIPT
+From: TechBooks India
+Ref#: TB-8841
+Issued On: 2026-12-14
+Purchased Items:
+- Designing Data-Intensive Apps | Qty: 3 | Price: Rs. 1500
+- Hands-On LLM Engineering | Qty: 2 | Price: Rs. 1100
+Total Payable: Rs. 6700

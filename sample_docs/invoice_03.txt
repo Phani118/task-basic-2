@@ -1,0 +1,7 @@
+INVOICE #OS-4420
+Supplier: OpenScale API Labs Inc.
+Date: 15/12/2026
+Line Items:
+  * Token API Pro Tier (qty 1) - $49.00
+  * Dedicated Support Plan (qty 1) - $25.00
+Amount Due: USD 74.00

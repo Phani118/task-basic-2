@@ -1,0 +1,8 @@
+NOTICE: Receipt Scan Copy
+From: PromptCraft Training LLP
+Ref: PCT-909
+Dt: 21/12/2026
+Charges:
+  1. LLM Safety Workshop Seat (1 x INR 1500.00)
+  2. Evaluation Lab Workbook (1 x INR 450.00)
+Paid Total: Rs. 1950

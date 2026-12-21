@@ -1,0 +1,10 @@
+TAX INVOICE
+Vendor: Vijayawada Cloud Systems Pvt Ltd
+Invoice No: INV-2026-101
+Date: 12 Dec 2026
+Bill To: DVR & Dr. HS MIC College of Technology
+Items:
+  1. GPU Compute Instance (2 x INR 4500.00)
+  2. Vector Storage Add-on (1 x INR 1200.00)
+Grand Total: INR 10200.00
+Thank you for your business!

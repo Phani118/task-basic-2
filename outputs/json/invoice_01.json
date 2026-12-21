@@ -1,0 +1,19 @@
+{
+  "invoice_id": "INV-2026-101",
+  "vendor_name": "Vijayawada Cloud Systems Pvt Ltd",
+  "invoice_date": "2026-12-12",
+  "total_amount": 10200.0,
+  "currency": "INR",
+  "items": [
+    {
+      "description": "GPU Compute Instance",
+      "quantity": 2,
+      "unit_price": 4500.0
+    },
+    {
+      "description": "Vector Storage Add-on",
+      "quantity": 1,
+      "unit_price": 1200.0
+    }
+  ]
+}

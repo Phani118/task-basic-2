@@ -1,0 +1,19 @@
+{
+  "invoice_id": "KEC-310",
+  "vendor_name": "Kavya Event Caterers",
+  "invoice_date": "2026-12-19",
+  "total_amount": 6600.0,
+  "currency": "INR",
+  "items": [
+    {
+      "description": "Seminar Lunch Boxes",
+      "quantity": 30,
+      "unit_price": 180.0
+    },
+    {
+      "description": "Bottled Water Crates",
+      "quantity": 5,
+      "unit_price": 240.0
+    }
+  ]
+}

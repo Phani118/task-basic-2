@@ -1,0 +1,7 @@
+GreenLeaf Campus Printing
+Inv ID: GLP-550
+Date: 2026-12-21
+Items:
+- Workshop Certificates Glossy (50 x INR 22.00)
+- Lanyard Badges (50 x INR 35.00)
+Total Due: INR 2850.00

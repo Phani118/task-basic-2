@@ -1,0 +1,7 @@
+Apex Hardware Components
+Invoice #AHC-1182
+Date: Dec 20, 2026
+Ordered:
+  * Raspberry Pi 5 8GB (qty 2) @ $80.00
+  * USB-C Power Supply (qty 2) @ $12.00
+Balance Paid: USD 184.00

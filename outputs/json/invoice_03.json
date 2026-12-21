@@ -1,0 +1,19 @@
+{
+  "invoice_id": "OS-4420",
+  "vendor_name": "OpenScale API Labs Inc.",
+  "invoice_date": "2026-12-15",
+  "total_amount": 74.0,
+  "currency": "USD",
+  "items": [
+    {
+      "description": "Token API Pro Tier",
+      "quantity": 1,
+      "unit_price": 49.0
+    },
+    {
+      "description": "Dedicated Support Plan",
+      "quantity": 1,
+      "unit_price": 25.0
+    }
+  ]
+}

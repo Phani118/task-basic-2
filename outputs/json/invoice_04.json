@@ -1,0 +1,19 @@
+{
+  "invoice_id": "SVS-0903",
+  "vendor_name": "Sri Venkateswara Stationery Mart",
+  "invoice_date": "2026-12-16",
+  "total_amount": 2200.0,
+  "currency": "INR",
+  "items": [
+    {
+      "description": "A4 Printing Paper Ream",
+      "quantity": 5,
+      "unit_price": 320.0
+    },
+    {
+      "description": "Whiteboard Markers Pack",
+      "quantity": 4,
+      "unit_price": 150.0
+    }
+  ]
+}

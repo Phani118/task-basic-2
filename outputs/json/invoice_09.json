@@ -1,0 +1,19 @@
+{
+  "invoice_id": "GLP-550",
+  "vendor_name": "GreenLeaf Campus Printing",
+  "invoice_date": "2026-12-21",
+  "total_amount": 2850.0,
+  "currency": "INR",
+  "items": [
+    {
+      "description": "Workshop Certificates Glossy",
+      "quantity": 50,
+      "unit_price": 22.0
+    },
+    {
+      "description": "Lanyard Badges",
+      "quantity": 50,
+      "unit_price": 35.0
+    }
+  ]
+}
